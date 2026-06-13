@@ -749,7 +749,10 @@
   border-radius:10px;
   outline:none;
   transition:0.3s;
-   
+   background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+
+ 
  
 }
 
@@ -757,6 +760,7 @@
 .contact-form textarea:focus{
   border-color:#b784a7;
   box-shadow:0 0 5px rgba(183,132,167,0.4);
+  
 }
 
 .contact-form button{
