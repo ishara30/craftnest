@@ -54,7 +54,7 @@ const Gallery = () => {
         <div className="gallery-card">
           <img src="https://livesimply.me/wp-content/uploads/2023/09/homemade-candles-.jpeg" alt="" />
           <div className="overlay">
-            <h3>Candle Making</h3>
+            <h3>Candle Making </h3>
           </div>
         </div>
 
