@@ -45,14 +45,14 @@ const Gallery = () => {
         </div>
 
         <div className="gallery-card">
-          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=800" alt="" />
+          <img src="https://artsshala.com/cdn/shop/files/Paper_Craft_Course_in_Delhi.jpg?v=1751024166" alt="" />
           <div className="overlay">
             <h3>Paper Crafts</h3>
           </div>
         </div>
 
         <div className="gallery-card">
-          <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=800" alt="" />
+          <img src="https://livesimply.me/wp-content/uploads/2023/09/homemade-candles-.jpeg" alt="" />
           <div className="overlay">
             <h3>Candle Making</h3>
           </div>
